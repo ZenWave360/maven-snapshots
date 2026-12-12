@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+  <groupId>io.zenwave360.js</groupId>
+  <artifactId>js-interpreter-kmp</artifactId>
+  <versioning>
+    <latest>0.1.1-SNAPSHOT</latest>
+    <versions>
+      <version>0.1.0-SNAPSHOT</version>
+      <version>0.1.1-SNAPSHOT</version>
+    </versions>
+    <lastUpdated>20261210180445</lastUpdated>
+  </versioning>
+</metadata>
