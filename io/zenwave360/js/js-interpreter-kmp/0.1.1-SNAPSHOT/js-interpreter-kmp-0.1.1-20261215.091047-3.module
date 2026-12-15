@@ -1,0 +1,169 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.zenwave360.js",
+    "module": "js-interpreter-kmp",
+    "version": "0.1.1-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "js-interpreter-kmp-metadata-0.1.1-SNAPSHOT.jar",
+          "url": "js-interpreter-kmp-0.1.1-SNAPSHOT.jar",
+          "size": 90565,
+          "sha512": "91b473385a23460b75f097eb13bf87b63437ab13d1522ff18fa5c9fe8e2ab8f83821e437ab6573b193737b5e64392966f6b0f8eebd68a48f559fb69b12ef4aee",
+          "sha256": "fb35d467b6be371cdb43888d04ed91f1f5af999689a2101b99d00ceac4056a7c",
+          "sha1": "b9b86b364a7ddbb8ba8ececc6b20788dab9d5400",
+          "md5": "b58569ff23eb7a72326303e4a29d5dd2"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "js-interpreter-kmp-kotlin-0.1.1-SNAPSHOT-sources.jar",
+          "url": "js-interpreter-kmp-0.1.1-SNAPSHOT-sources.jar",
+          "size": 290262,
+          "sha512": "d5b3c844432e66f150d6f8b539bfca21cb32ba1e52bfff5d77f0fa25dbf2676480b284594bae40bf6cd5f507a77921e3c36555003e79d563efe41bfef2d096c0",
+          "sha256": "8f7c51e9dfe6c1b2ce86fc19cb8e4c1665c87cdb1a35fc69a1c9fd57d60ab716",
+          "sha1": "d286f977b25315aee1649f8ad99dfb837d15dd04",
+          "md5": "0a92c755725dbb071991d700d3874686"
+        }
+      ]
+    },
+    {
+      "name": "jsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../js-interpreter-kmp-js/0.1.1-SNAPSHOT/js-interpreter-kmp-js-0.1.1-SNAPSHOT.module",
+        "group": "io.zenwave360.js",
+        "module": "js-interpreter-kmp-js",
+        "version": "0.1.1-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../js-interpreter-kmp-js/0.1.1-SNAPSHOT/js-interpreter-kmp-js-0.1.1-SNAPSHOT.module",
+        "group": "io.zenwave360.js",
+        "module": "js-interpreter-kmp-js",
+        "version": "0.1.1-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../js-interpreter-kmp-js/0.1.1-SNAPSHOT/js-interpreter-kmp-js-0.1.1-SNAPSHOT.module",
+        "group": "io.zenwave360.js",
+        "module": "js-interpreter-kmp-js",
+        "version": "0.1.1-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../js-interpreter-kmp-jvm/0.1.1-SNAPSHOT/js-interpreter-kmp-jvm-0.1.1-SNAPSHOT.module",
+        "group": "io.zenwave360.js",
+        "module": "js-interpreter-kmp-jvm",
+        "version": "0.1.1-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../js-interpreter-kmp-jvm/0.1.1-SNAPSHOT/js-interpreter-kmp-jvm-0.1.1-SNAPSHOT.module",
+        "group": "io.zenwave360.js",
+        "module": "js-interpreter-kmp-jvm",
+        "version": "0.1.1-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../js-interpreter-kmp-jvm/0.1.1-SNAPSHOT/js-interpreter-kmp-jvm-0.1.1-SNAPSHOT.module",
+        "group": "io.zenwave360.js",
+        "module": "js-interpreter-kmp-jvm",
+        "version": "0.1.1-SNAPSHOT"
+      }
+    }
+  ]
+}
