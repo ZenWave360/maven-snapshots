@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../dsl-kotlin/1.14.0-SNAPSHOT/dsl-kotlin-1.14.0-SNAPSHOT.module",
+    "group": "io.zenwave360.dsl",
+    "module": "dsl-kotlin",
+    "version": "1.14.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "dsl-kotlin-jvm-1.14.0-SNAPSHOT.jar",
+          "url": "dsl-kotlin-jvm-1.14.0-SNAPSHOT.jar",
+          "size": 2497210,
+          "sha512": "4be1f650604efa73b71b4b32ebedc5bb41c969ac19ec3e7344564a096267c707803b49dff9591cf476388516e8b8b37a28166200047cb6cbba107e90dc4be589",
+          "sha256": "d4afbae45d731bb7e59030a14d4149f9576c68131461acaaac017e9691f3820d",
+          "sha1": "dafb6558bf448dde81d6cc8dce5f086358291086",
+          "md5": "11c2247ad88a199347b605b2023c98d4"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "org.eclipse.elk",
+          "module": "org.eclipse.elk.alg.layered",
+          "version": {
+            "requires": "0.10.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.6.3"
+          }
+        },
+        {
+          "group": "com.strumenta",
+          "module": "antlr-kotlin-runtime",
+          "version": {
+            "requires": "1.0.4"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.8.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "dsl-kotlin-jvm-1.14.0-SNAPSHOT.jar",
+          "url": "dsl-kotlin-jvm-1.14.0-SNAPSHOT.jar",
+          "size": 2497210,
+          "sha512": "4be1f650604efa73b71b4b32ebedc5bb41c969ac19ec3e7344564a096267c707803b49dff9591cf476388516e8b8b37a28166200047cb6cbba107e90dc4be589",
+          "sha256": "d4afbae45d731bb7e59030a14d4149f9576c68131461acaaac017e9691f3820d",
+          "sha1": "dafb6558bf448dde81d6cc8dce5f086358291086",
+          "md5": "11c2247ad88a199347b605b2023c98d4"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "dsl-kotlin-jvm-1.14.0-SNAPSHOT-sources.jar",
+          "url": "dsl-kotlin-jvm-1.14.0-SNAPSHOT-sources.jar",
+          "size": 431695,
+          "sha512": "60ed360932ea3cf6b85a9c56736b28fa2ddbe0a73388673c979582a8ace3eb683313cdc5f9c97a50b06164e12ce061b211466dd56d3da06fca177a907f402344",
+          "sha256": "26210a08626ba91c8e102715ef2ee1daae10102da3823d51f666453872fa1cb7",
+          "sha1": "d834c7bc29fb0f188144ed5786c5aba5ae8e7622",
+          "md5": "bf4a4738ef8ff4f5fa82045c7255a3d6"
+        }
+      ]
+    }
+  ]
+}

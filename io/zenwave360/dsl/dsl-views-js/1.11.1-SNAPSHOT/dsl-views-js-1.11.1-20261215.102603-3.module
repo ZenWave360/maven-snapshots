@@ -1,0 +1,137 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../dsl-views/1.11.1-SNAPSHOT/dsl-views-1.11.1-SNAPSHOT.module",
+    "group": "io.zenwave360.dsl",
+    "module": "dsl-views",
+    "version": "1.11.1-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "jsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-dom-api-compat",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "io.zenwave360.dsl",
+          "module": "dsl-kotlin",
+          "version": {
+            "requires": "1.11.1-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "dsl-views-js-1.11.1-SNAPSHOT.klib",
+          "url": "dsl-views-js-1.11.1-SNAPSHOT.klib",
+          "size": 343649,
+          "sha512": "2e9272be67c028028c8d740b26088c43f8cf70d2cdac1b06239576e203e7b7474da7441fec25f64936f5381b9aba6c0a86341cf4ddfbb0a6a3120e327bd22efa",
+          "sha256": "284be5c7c644e2cf501bef98ad86c9639d4666936df4fa2d3550512c40fb0df6",
+          "sha1": "cb8f9bc457c752eeb606a102e83c73f8f28d6a11",
+          "md5": "8eb736a7700099a0fff32e61a46eff36"
+        }
+      ]
+    },
+    {
+      "name": "jsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-dom-api-compat",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "io.zenwave360.dsl",
+          "module": "dsl-kotlin",
+          "version": {
+            "requires": "1.11.1-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.6.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "dsl-views-js-1.11.1-SNAPSHOT.klib",
+          "url": "dsl-views-js-1.11.1-SNAPSHOT.klib",
+          "size": 343649,
+          "sha512": "2e9272be67c028028c8d740b26088c43f8cf70d2cdac1b06239576e203e7b7474da7441fec25f64936f5381b9aba6c0a86341cf4ddfbb0a6a3120e327bd22efa",
+          "sha256": "284be5c7c644e2cf501bef98ad86c9639d4666936df4fa2d3550512c40fb0df6",
+          "sha1": "cb8f9bc457c752eeb606a102e83c73f8f28d6a11",
+          "md5": "8eb736a7700099a0fff32e61a46eff36"
+        }
+      ]
+    },
+    {
+      "name": "jsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "files": [
+        {
+          "name": "dsl-views-js-1.11.1-SNAPSHOT-sources.jar",
+          "url": "dsl-views-js-1.11.1-SNAPSHOT-sources.jar",
+          "size": 56545,
+          "sha512": "df830aae25da7a8c781c36c8e79265bbb1e9e51e10e31eb8aa69d624fa47f5d538f7b77198818d8d64c922505dec1a44137874b4c1cdde69933f54390925ca75",
+          "sha256": "fb6ebe4f31faa287a6ff91678cc22fcebbc7e3e99ca9af5168cfb85d082a8a1b",
+          "sha1": "faef025add38e096e2dfa4be02d79077e8585de0",
+          "md5": "da938669994ef15eaba4603464508466"
+        }
+      ]
+    }
+  ]
+}

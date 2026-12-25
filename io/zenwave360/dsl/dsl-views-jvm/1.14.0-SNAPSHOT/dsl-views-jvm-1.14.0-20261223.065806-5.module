@@ -1,0 +1,123 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../dsl-views/1.14.0-SNAPSHOT/dsl-views-1.14.0-SNAPSHOT.module",
+    "group": "io.zenwave360.dsl",
+    "module": "dsl-views",
+    "version": "1.14.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.zenwave360.dsl",
+          "module": "dsl-kotlin",
+          "version": {
+            "requires": "1.14.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "dsl-views-jvm-1.14.0-SNAPSHOT.jar",
+          "url": "dsl-views-jvm-1.14.0-SNAPSHOT.jar",
+          "size": 318280,
+          "sha512": "3a941a80647271fa47a2843a69683b0997aa47cc41e5fdb97a169b73fe937348773e556e815ba9259414d26175a79aa9ef035b0c2cc486fdfef721d9816718e9",
+          "sha256": "9fc25b979ae194b42de524f3100e7f12cd6ac399f19c14b56ac162186d24c85b",
+          "sha1": "e3d20f1700ca06373c03713a98c7193812681b70",
+          "md5": "deb088322ce101caaa2a2ea4664f01cd"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.zenwave360.dsl",
+          "module": "dsl-kotlin",
+          "version": {
+            "requires": "1.14.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.6.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "dsl-views-jvm-1.14.0-SNAPSHOT.jar",
+          "url": "dsl-views-jvm-1.14.0-SNAPSHOT.jar",
+          "size": 318280,
+          "sha512": "3a941a80647271fa47a2843a69683b0997aa47cc41e5fdb97a169b73fe937348773e556e815ba9259414d26175a79aa9ef035b0c2cc486fdfef721d9816718e9",
+          "sha256": "9fc25b979ae194b42de524f3100e7f12cd6ac399f19c14b56ac162186d24c85b",
+          "sha1": "e3d20f1700ca06373c03713a98c7193812681b70",
+          "md5": "deb088322ce101caaa2a2ea4664f01cd"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "dsl-views-jvm-1.14.0-SNAPSHOT-sources.jar",
+          "url": "dsl-views-jvm-1.14.0-SNAPSHOT-sources.jar",
+          "size": 56734,
+          "sha512": "a0870eb515e8aefb555bbb488a7096a7c6c7622e6df8ed1390c218d23c67745d8bbe44ac692634ebf539423f8bde34396906e7dbe1707144b46573eab0466c08",
+          "sha256": "0e05546f92f21f47f793576a4e78c8029d64f6aa338dcf75dd8ca58921580130",
+          "sha1": "b304cf0eaa9cc101fc56a605cbe6cf3446f24e75",
+          "md5": "09c0d7b46355e69752896fc766abeb47"
+        }
+      ]
+    }
+  ]
+}

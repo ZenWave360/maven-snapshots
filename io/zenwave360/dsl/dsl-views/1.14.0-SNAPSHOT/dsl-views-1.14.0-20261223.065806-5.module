@@ -1,0 +1,176 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.zenwave360.dsl",
+    "module": "dsl-views",
+    "version": "1.14.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "io.zenwave360.dsl",
+          "module": "dsl-kotlin",
+          "version": {
+            "requires": "1.14.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "dsl-views-metadata-1.14.0-SNAPSHOT.jar",
+          "url": "dsl-views-1.14.0-SNAPSHOT.jar",
+          "size": 26915,
+          "sha512": "120bff6eac2b57eb956b1208fba07251317ad21c37ccb97fb32f1a6497f243e91e72e07eded5dd7c635e18042d71c0174c7e9c95a7ff7ed93621517cc6b7a68e",
+          "sha256": "a54660b64270c0de2f2aa08b00571047f31c5f544d07ef006985fee5ff15f624",
+          "sha1": "af52d80ed15c749b3d7c8cdeb520b259b51cdff2",
+          "md5": "9addb380f459989e77c80612b5a0ffea"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "dsl-views-kotlin-1.14.0-SNAPSHOT-sources.jar",
+          "url": "dsl-views-1.14.0-SNAPSHOT-sources.jar",
+          "size": 56734,
+          "sha512": "a0870eb515e8aefb555bbb488a7096a7c6c7622e6df8ed1390c218d23c67745d8bbe44ac692634ebf539423f8bde34396906e7dbe1707144b46573eab0466c08",
+          "sha256": "0e05546f92f21f47f793576a4e78c8029d64f6aa338dcf75dd8ca58921580130",
+          "sha1": "b304cf0eaa9cc101fc56a605cbe6cf3446f24e75",
+          "md5": "09c0d7b46355e69752896fc766abeb47"
+        }
+      ]
+    },
+    {
+      "name": "jsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../dsl-views-js/1.14.0-SNAPSHOT/dsl-views-js-1.14.0-SNAPSHOT.module",
+        "group": "io.zenwave360.dsl",
+        "module": "dsl-views-js",
+        "version": "1.14.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../dsl-views-js/1.14.0-SNAPSHOT/dsl-views-js-1.14.0-SNAPSHOT.module",
+        "group": "io.zenwave360.dsl",
+        "module": "dsl-views-js",
+        "version": "1.14.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../dsl-views-js/1.14.0-SNAPSHOT/dsl-views-js-1.14.0-SNAPSHOT.module",
+        "group": "io.zenwave360.dsl",
+        "module": "dsl-views-js",
+        "version": "1.14.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../dsl-views-jvm/1.14.0-SNAPSHOT/dsl-views-jvm-1.14.0-SNAPSHOT.module",
+        "group": "io.zenwave360.dsl",
+        "module": "dsl-views-jvm",
+        "version": "1.14.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../dsl-views-jvm/1.14.0-SNAPSHOT/dsl-views-jvm-1.14.0-SNAPSHOT.module",
+        "group": "io.zenwave360.dsl",
+        "module": "dsl-views-jvm",
+        "version": "1.14.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../dsl-views-jvm/1.14.0-SNAPSHOT/dsl-views-jvm-1.14.0-SNAPSHOT.module",
+        "group": "io.zenwave360.dsl",
+        "module": "dsl-views-jvm",
+        "version": "1.14.0-SNAPSHOT"
+      }
+    }
+  ]
+}

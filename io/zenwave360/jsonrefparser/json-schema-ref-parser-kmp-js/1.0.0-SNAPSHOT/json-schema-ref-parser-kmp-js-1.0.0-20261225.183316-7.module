@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../json-schema-ref-parser-kmp/1.0.0-SNAPSHOT/json-schema-ref-parser-kmp-1.0.0-SNAPSHOT.module",
+    "group": "io.zenwave360.jsonrefparser",
+    "module": "json-schema-ref-parser-kmp",
+    "version": "1.0.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "jsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-dom-api-compat",
+          "version": {
+            "requires": "2.2.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "json-schema-ref-parser-kmp-js-1.0.0-SNAPSHOT.klib",
+          "url": "json-schema-ref-parser-kmp-js-1.0.0-SNAPSHOT.klib",
+          "size": 130196,
+          "sha512": "715f40f3877bb1b8b45b5f3f35bcb27290527699bccac1c927db805d4da64039fa223e4515c2277e02c9ce2503cdfa6f17fd6783620d8bb95f6d2d5ed46704ab",
+          "sha256": "4a903111d88d1ed629bfe08272ff08c3df4c3287ebbed6e27a6ad500e1ffc1d8",
+          "sha1": "fa5713b91fbcaa1b7680e48b0bbf475171bf16a8",
+          "md5": "708cc2adb01901f44d11d058e941ad19"
+        }
+      ]
+    },
+    {
+      "name": "jsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-dom-api-compat",
+          "version": {
+            "requires": "2.2.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        },
+        {
+          "group": "it.krzeminski",
+          "module": "snakeyaml-engine-kmp",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "json-schema-ref-parser-kmp-js-1.0.0-SNAPSHOT.klib",
+          "url": "json-schema-ref-parser-kmp-js-1.0.0-SNAPSHOT.klib",
+          "size": 130196,
+          "sha512": "715f40f3877bb1b8b45b5f3f35bcb27290527699bccac1c927db805d4da64039fa223e4515c2277e02c9ce2503cdfa6f17fd6783620d8bb95f6d2d5ed46704ab",
+          "sha256": "4a903111d88d1ed629bfe08272ff08c3df4c3287ebbed6e27a6ad500e1ffc1d8",
+          "sha1": "fa5713b91fbcaa1b7680e48b0bbf475171bf16a8",
+          "md5": "708cc2adb01901f44d11d058e941ad19"
+        }
+      ]
+    },
+    {
+      "name": "jsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "files": [
+        {
+          "name": "json-schema-ref-parser-kmp-js-1.0.0-SNAPSHOT-sources.jar",
+          "url": "json-schema-ref-parser-kmp-js-1.0.0-SNAPSHOT-sources.jar",
+          "size": 31258,
+          "sha512": "cbee96e4e05139b08f13564d24ea163e580b6e6359c3fb2ea5c839aa6a62dbb655b33fec94a43f523a760c5b4749f03e9dd8e1e468b5234c0e538fc95209e383",
+          "sha256": "cbb578da4580a0c4e8e2cc9f81ab91de207bbd89f8f9736f8967ededea8d69ac",
+          "sha1": "e08191c26a42b4a9215563f79702e25bfb702aee",
+          "md5": "e3264fff3cdfa40d3f72c8bad8a14106"
+        }
+      ]
+    }
+  ]
+}
