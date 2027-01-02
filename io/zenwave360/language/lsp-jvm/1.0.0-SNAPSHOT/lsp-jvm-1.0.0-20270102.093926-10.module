@@ -1,0 +1,120 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.zenwave360.language",
+    "module": "lsp-jvm",
+    "version": "1.0.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "lsp-jvm-1.0.0-SNAPSHOT.jar",
+          "url": "lsp-jvm-1.0.0-SNAPSHOT.jar",
+          "size": 137533,
+          "sha512": "7ddbb7bb3518a7677849595f8b41e3de9165ee5b85c4e1e9dacf7ad414594811880ea8d2b46a0d459ceba7c3ee2b429b503c56035f1f91b48b92dbdc889f8572",
+          "sha256": "b3e9f946d6cdc5dfa8a6d9accbf1c8f147aa4f9fc195b127fa2ea39ad640bcee",
+          "sha1": "ec9eeea4db1a9497ecf7558b03e57ad8f9511dd9",
+          "md5": "f4fcc09319f7ba8877daa7009052b6f6"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.zenwave360.language",
+          "module": "lsp-core",
+          "version": {
+            "requires": "1.0.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.eclipse.lsp4j",
+          "module": "org.eclipse.lsp4j",
+          "version": {
+            "requires": "0.21.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8"
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.8.1"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "lsp-jvm-1.0.0-SNAPSHOT.jar",
+          "url": "lsp-jvm-1.0.0-SNAPSHOT.jar",
+          "size": 137533,
+          "sha512": "7ddbb7bb3518a7677849595f8b41e3de9165ee5b85c4e1e9dacf7ad414594811880ea8d2b46a0d459ceba7c3ee2b429b503c56035f1f91b48b92dbdc889f8572",
+          "sha256": "b3e9f946d6cdc5dfa8a6d9accbf1c8f147aa4f9fc195b127fa2ea39ad640bcee",
+          "sha1": "ec9eeea4db1a9497ecf7558b03e57ad8f9511dd9",
+          "md5": "f4fcc09319f7ba8877daa7009052b6f6"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "lsp-jvm-1.0.0-SNAPSHOT-sources.jar",
+          "url": "lsp-jvm-1.0.0-SNAPSHOT-sources.jar",
+          "size": 18234,
+          "sha512": "5e8a14abbad97d5e459e00a3e716ce6b2fbc2d0f42dd9ca1a234639429cb02e9fc9b3465823f10eca8a2f3522670fa3419bc0f3be2bb7cf647a21d54b3cc6cec",
+          "sha256": "ba3da92147c926cbe40308c36da6d2d3e18570de2993ea4b9679b9bdde6e9086",
+          "sha1": "7dbaa3872bcdf56a53a4ddc7c89ccc86aafc0a5b",
+          "md5": "c6be771605d37d7986f11631c25f040d"
+        }
+      ]
+    }
+  ]
+}

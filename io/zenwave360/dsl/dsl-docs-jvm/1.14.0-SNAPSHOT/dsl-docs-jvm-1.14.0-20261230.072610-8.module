@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../dsl-docs/1.14.0-SNAPSHOT/dsl-docs-1.14.0-SNAPSHOT.module",
+    "group": "io.zenwave360.dsl",
+    "module": "dsl-docs",
+    "version": "1.14.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.zenwave360.dsl",
+          "module": "dsl-views",
+          "version": {
+            "requires": "1.14.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "dsl-docs-jvm-1.14.0-SNAPSHOT.jar",
+          "url": "dsl-docs-jvm-1.14.0-SNAPSHOT.jar",
+          "size": 657623,
+          "sha512": "6f5dd5b2eff5108799afee706ba1dad83579eb89d902952003270edc990ca534ae2f4ce2f653d48e9acf84cc8178e7c99cec4afd5c43fc7179153bdab6ca3683",
+          "sha256": "023c948bd9061401e71eff8e70b36eb6b65bbfff8d6220c6ce30f165b0770d33",
+          "sha1": "f5ad2c73b67794da2f9bd5bc28f80f05f5cd2e8b",
+          "md5": "76dd5bde3f48d3f360e860853af6204b"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.zenwave360.dsl",
+          "module": "dsl-views",
+          "version": {
+            "requires": "1.14.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "it.krzeminski",
+          "module": "snakeyaml-engine-kmp",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.6.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "dsl-docs-jvm-1.14.0-SNAPSHOT.jar",
+          "url": "dsl-docs-jvm-1.14.0-SNAPSHOT.jar",
+          "size": 657623,
+          "sha512": "6f5dd5b2eff5108799afee706ba1dad83579eb89d902952003270edc990ca534ae2f4ce2f653d48e9acf84cc8178e7c99cec4afd5c43fc7179153bdab6ca3683",
+          "sha256": "023c948bd9061401e71eff8e70b36eb6b65bbfff8d6220c6ce30f165b0770d33",
+          "sha1": "f5ad2c73b67794da2f9bd5bc28f80f05f5cd2e8b",
+          "md5": "76dd5bde3f48d3f360e860853af6204b"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "dsl-docs-jvm-1.14.0-SNAPSHOT-sources.jar",
+          "url": "dsl-docs-jvm-1.14.0-SNAPSHOT-sources.jar",
+          "size": 105305,
+          "sha512": "5821d72320672ac8574a45832168398e0852b666cd0764732df183dcb9dad7fabc2c46adc1b55a30b159d0e5d99c05745fb6936a721653f00c842aa693aef4c8",
+          "sha256": "d5167c9d23c79a1e6c1770ea6eb2c3a254f848fc304c0d91e6fd614a27967e73",
+          "sha1": "ee4a5ba22647135ae83c247919dfa55633f1e344",
+          "md5": "dd40aced446bb673a13ef195f161ec33"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../dsl-views/1.14.0-SNAPSHOT/dsl-views-1.14.0-SNAPSHOT.module",
+    "group": "io.zenwave360.dsl",
+    "module": "dsl-views",
+    "version": "1.14.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.zenwave360.dsl",
+          "module": "dsl-kotlin",
+          "version": {
+            "requires": "1.14.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "dsl-views-jvm-1.14.0-SNAPSHOT.jar",
+          "url": "dsl-views-jvm-1.14.0-SNAPSHOT.jar",
+          "size": 347784,
+          "sha512": "a74fc32cfa6b462efed26728736f166caec67cb3cb5efb464751434cc08209a941bbc9b7e72c76556abfa0579f67116fe70f69c63ef405136fdf2cd7e843ec23",
+          "sha256": "42e37f5aca07db2de71f7c89cf02246eab57b008ee5fe95b6b6065ee351bb1a7",
+          "sha1": "8aa98d1fa9d805a3ff2659ff4088d05a09449b80",
+          "md5": "4016c14eca82d8f3dac636bb3463962d"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.zenwave360.dsl",
+          "module": "dsl-kotlin",
+          "version": {
+            "requires": "1.14.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.6.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "dsl-views-jvm-1.14.0-SNAPSHOT.jar",
+          "url": "dsl-views-jvm-1.14.0-SNAPSHOT.jar",
+          "size": 347784,
+          "sha512": "a74fc32cfa6b462efed26728736f166caec67cb3cb5efb464751434cc08209a941bbc9b7e72c76556abfa0579f67116fe70f69c63ef405136fdf2cd7e843ec23",
+          "sha256": "42e37f5aca07db2de71f7c89cf02246eab57b008ee5fe95b6b6065ee351bb1a7",
+          "sha1": "8aa98d1fa9d805a3ff2659ff4088d05a09449b80",
+          "md5": "4016c14eca82d8f3dac636bb3463962d"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "dsl-views-jvm-1.14.0-SNAPSHOT-sources.jar",
+          "url": "dsl-views-jvm-1.14.0-SNAPSHOT-sources.jar",
+          "size": 60226,
+          "sha512": "c662beabe64e37c56645f59b5439729cfec94f1c0f5d420029944478995e0a4bb3d78d565c0ac628d4bd7bc7e736739d5dd47469546937ad0cce5535e10e5b01",
+          "sha256": "155a8e01d9a7e5c466953689b8959a376dc54a63c833c184f48a9c06c0e8ed37",
+          "sha1": "b738390f7592253bef8c84bc2079af0403231502",
+          "md5": "3823479d953929aa4285d893580f1fe3"
+        }
+      ]
+    }
+  ]
+}

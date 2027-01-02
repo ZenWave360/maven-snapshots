@@ -1,0 +1,176 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.zenwave360.dsl",
+    "module": "dsl-eventmodeling",
+    "version": "1.14.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "io.zenwave360.dsl",
+          "module": "dsl-kotlin",
+          "version": {
+            "requires": "1.14.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "dsl-eventmodeling-metadata-1.14.0-SNAPSHOT.jar",
+          "url": "dsl-eventmodeling-1.14.0-SNAPSHOT.jar",
+          "size": 42652,
+          "sha512": "1d2d17235f3978bb3a85ede82c4fd8ec0da84c8c22e8555b1e16107b6df3044b9dfa6d3ab1bdb30080e6adfdbecd63059bea2fa274bd8755300fbf4e42ad7b0e",
+          "sha256": "7dbee5c989638d8fda03f9aaa15e3900eac238647a8bc9d01f9022dc5ff68874",
+          "sha1": "159b8ae44a2ca5b086aecb196826bc43cdf5d123",
+          "md5": "a1be10bba57f234c0367a1d750c2659f"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "dsl-eventmodeling-kotlin-1.14.0-SNAPSHOT-sources.jar",
+          "url": "dsl-eventmodeling-1.14.0-SNAPSHOT-sources.jar",
+          "size": 82222,
+          "sha512": "90c3d8f91a9aba904fdc21e8df663fd6ee1ac9135881000a26e24e10086b826050093163b3fda18bd0816c01e81b19409c9b4598476677448ce3becfc3abfe92",
+          "sha256": "fea0e87d4dbf077ef35bcca14a9ca81eb33b0fbe6cfb1a61be6d0c24abb6291c",
+          "sha1": "60a6cb73e88a08be7f34ba4184533b8317df9275",
+          "md5": "83ac36a530c803bacfd21a3587d2eb90"
+        }
+      ]
+    },
+    {
+      "name": "jsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../dsl-eventmodeling-js/1.14.0-SNAPSHOT/dsl-eventmodeling-js-1.14.0-SNAPSHOT.module",
+        "group": "io.zenwave360.dsl",
+        "module": "dsl-eventmodeling-js",
+        "version": "1.14.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../dsl-eventmodeling-js/1.14.0-SNAPSHOT/dsl-eventmodeling-js-1.14.0-SNAPSHOT.module",
+        "group": "io.zenwave360.dsl",
+        "module": "dsl-eventmodeling-js",
+        "version": "1.14.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../dsl-eventmodeling-js/1.14.0-SNAPSHOT/dsl-eventmodeling-js-1.14.0-SNAPSHOT.module",
+        "group": "io.zenwave360.dsl",
+        "module": "dsl-eventmodeling-js",
+        "version": "1.14.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../dsl-eventmodeling-jvm/1.14.0-SNAPSHOT/dsl-eventmodeling-jvm-1.14.0-SNAPSHOT.module",
+        "group": "io.zenwave360.dsl",
+        "module": "dsl-eventmodeling-jvm",
+        "version": "1.14.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../dsl-eventmodeling-jvm/1.14.0-SNAPSHOT/dsl-eventmodeling-jvm-1.14.0-SNAPSHOT.module",
+        "group": "io.zenwave360.dsl",
+        "module": "dsl-eventmodeling-jvm",
+        "version": "1.14.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../dsl-eventmodeling-jvm/1.14.0-SNAPSHOT/dsl-eventmodeling-jvm-1.14.0-SNAPSHOT.module",
+        "group": "io.zenwave360.dsl",
+        "module": "dsl-eventmodeling-jvm",
+        "version": "1.14.0-SNAPSHOT"
+      }
+    }
+  ]
+}

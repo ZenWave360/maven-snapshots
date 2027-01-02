@@ -1,0 +1,137 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../dsl-eventmodeling/1.14.1-SNAPSHOT/dsl-eventmodeling-1.14.1-SNAPSHOT.module",
+    "group": "io.zenwave360.dsl",
+    "module": "dsl-eventmodeling",
+    "version": "1.14.1-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.zenwave360.dsl",
+          "module": "dsl-kotlin",
+          "version": {
+            "requires": "1.14.1-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "dsl-eventmodeling-jvm-1.14.1-SNAPSHOT.jar",
+          "url": "dsl-eventmodeling-jvm-1.14.1-SNAPSHOT.jar",
+          "size": 590927,
+          "sha512": "1ec2a9b483973453177078f2b167d8786f0af6c5c2e1c037b920989a22a13165fbd7f553bab5063f5d3aaa8d7e6c761538fc7dbd03944b3dde711222347b18eb",
+          "sha256": "786f1dbccf7b21f6177a59cf7d493422961d4793bf27a0527999812b6c6a6720",
+          "sha1": "8853d492847a58e7c26c7ad5ea7843d818fbf67f",
+          "md5": "018107d80a9f1ce4cd60cc2f6ff5ae48"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.zenwave360.dsl",
+          "module": "dsl-kotlin",
+          "version": {
+            "requires": "1.14.1-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "io.zenwave360.dsl",
+          "module": "dsl-views",
+          "version": {
+            "requires": "1.14.1-SNAPSHOT"
+          }
+        },
+        {
+          "group": "it.krzeminski",
+          "module": "snakeyaml-engine-kmp",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.6.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "dsl-eventmodeling-jvm-1.14.1-SNAPSHOT.jar",
+          "url": "dsl-eventmodeling-jvm-1.14.1-SNAPSHOT.jar",
+          "size": 590927,
+          "sha512": "1ec2a9b483973453177078f2b167d8786f0af6c5c2e1c037b920989a22a13165fbd7f553bab5063f5d3aaa8d7e6c761538fc7dbd03944b3dde711222347b18eb",
+          "sha256": "786f1dbccf7b21f6177a59cf7d493422961d4793bf27a0527999812b6c6a6720",
+          "sha1": "8853d492847a58e7c26c7ad5ea7843d818fbf67f",
+          "md5": "018107d80a9f1ce4cd60cc2f6ff5ae48"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "dsl-eventmodeling-jvm-1.14.1-SNAPSHOT-sources.jar",
+          "url": "dsl-eventmodeling-jvm-1.14.1-SNAPSHOT-sources.jar",
+          "size": 90571,
+          "sha512": "0e4e49e12de3655326b267a58ccfe3c0e73744e2fefc6a9e2f1e74bfc8c90a015f31f8f861eb0c8229bc5e3620cf6b4584d174ca256a10b6dc67d931e4d54ca5",
+          "sha256": "bbf35d49e5dd60ef59790cb827fe1d7c6f0de97bc5ba3d1b52598c6f271d8021",
+          "sha1": "d1b155631483f6a6a87280e0a2f3feef0543a4fa",
+          "md5": "6b54520cc319148cdf00e261688ec9f4"
+        }
+      ]
+    }
+  ]
+}

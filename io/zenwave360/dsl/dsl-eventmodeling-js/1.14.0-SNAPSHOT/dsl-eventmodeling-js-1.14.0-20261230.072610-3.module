@@ -1,0 +1,151 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../dsl-eventmodeling/1.14.0-SNAPSHOT/dsl-eventmodeling-1.14.0-SNAPSHOT.module",
+    "group": "io.zenwave360.dsl",
+    "module": "dsl-eventmodeling",
+    "version": "1.14.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "jsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-dom-api-compat",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "io.zenwave360.dsl",
+          "module": "dsl-kotlin",
+          "version": {
+            "requires": "1.14.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "dsl-eventmodeling-js-1.14.0-SNAPSHOT.klib",
+          "url": "dsl-eventmodeling-js-1.14.0-SNAPSHOT.klib",
+          "size": 565148,
+          "sha512": "7dc7d41336e0e288fab3cc60c206b14c9a9b0dbda34cd75648334dc141a353c5354ec5db42f186dda072c27ad341eb2adc21a9e09d4a8f22cf208dd61881740c",
+          "sha256": "db9682a95ad3396a02b86e6e5196ea486dcb859475681930f7a24325f24a7549",
+          "sha1": "4ad2876eed14343b96344d354d9302330d1d7cf2",
+          "md5": "bc58c2adc1a837e5a3c90200893b95d8"
+        }
+      ]
+    },
+    {
+      "name": "jsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-dom-api-compat",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "io.zenwave360.dsl",
+          "module": "dsl-kotlin",
+          "version": {
+            "requires": "1.14.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "io.zenwave360.dsl",
+          "module": "dsl-views",
+          "version": {
+            "requires": "1.14.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "it.krzeminski",
+          "module": "snakeyaml-engine-kmp",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.6.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "dsl-eventmodeling-js-1.14.0-SNAPSHOT.klib",
+          "url": "dsl-eventmodeling-js-1.14.0-SNAPSHOT.klib",
+          "size": 565148,
+          "sha512": "7dc7d41336e0e288fab3cc60c206b14c9a9b0dbda34cd75648334dc141a353c5354ec5db42f186dda072c27ad341eb2adc21a9e09d4a8f22cf208dd61881740c",
+          "sha256": "db9682a95ad3396a02b86e6e5196ea486dcb859475681930f7a24325f24a7549",
+          "sha1": "4ad2876eed14343b96344d354d9302330d1d7cf2",
+          "md5": "bc58c2adc1a837e5a3c90200893b95d8"
+        }
+      ]
+    },
+    {
+      "name": "jsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "files": [
+        {
+          "name": "dsl-eventmodeling-js-1.14.0-SNAPSHOT-sources.jar",
+          "url": "dsl-eventmodeling-js-1.14.0-SNAPSHOT-sources.jar",
+          "size": 82222,
+          "sha512": "90c3d8f91a9aba904fdc21e8df663fd6ee1ac9135881000a26e24e10086b826050093163b3fda18bd0816c01e81b19409c9b4598476677448ce3becfc3abfe92",
+          "sha256": "fea0e87d4dbf077ef35bcca14a9ca81eb33b0fbe6cfb1a61be6d0c24abb6291c",
+          "sha1": "60a6cb73e88a08be7f34ba4184533b8317df9275",
+          "md5": "83ac36a530c803bacfd21a3587d2eb90"
+        }
+      ]
+    }
+  ]
+}

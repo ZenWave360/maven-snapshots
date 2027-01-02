@@ -1,0 +1,169 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.zenwave360.jsonrefparser",
+    "module": "json-schema-ref-parser-kmp",
+    "version": "1.0.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "json-schema-ref-parser-kmp-metadata-1.0.0-SNAPSHOT.jar",
+          "url": "json-schema-ref-parser-kmp-1.0.0-SNAPSHOT.jar",
+          "size": 16364,
+          "sha512": "2e3a0f6dbfb6a02d87e309a92b74415690d60412c5ab6aee12632b81a5c6437800535f77d0ae6185cb2bb5119f072cec20004e100fde720a4d164b1a6976885b",
+          "sha256": "72de836c36067cbd611dfcf8ad84d309f5cedaebfb2bc80a77b2e732acc5eaf9",
+          "sha1": "5ed2683ef1400d1fa6da717ad07494216d498c11",
+          "md5": "6213869532195d6e9bf8f51b74a52d61"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "json-schema-ref-parser-kmp-kotlin-1.0.0-SNAPSHOT-sources.jar",
+          "url": "json-schema-ref-parser-kmp-1.0.0-SNAPSHOT-sources.jar",
+          "size": 23287,
+          "sha512": "9014c19cc439712516c28b0c50eaa551333ca8241feac348e9e5a7ee987eee5e128a8ad62d76b69c2f81dc876d6fe06122d44aa760afe96cdd5b26c25e2c5f3e",
+          "sha256": "e05c51065df6196b470b9f0ef6b98301286264303855b356d7be9d3c2461c475",
+          "sha1": "05476c2612d4c622590f768955a00084577cdab7",
+          "md5": "5efd02d55098261d06ebb0ca154a9410"
+        }
+      ]
+    },
+    {
+      "name": "jsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../json-schema-ref-parser-kmp-js/1.0.0-SNAPSHOT/json-schema-ref-parser-kmp-js-1.0.0-SNAPSHOT.module",
+        "group": "io.zenwave360.jsonrefparser",
+        "module": "json-schema-ref-parser-kmp-js",
+        "version": "1.0.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../json-schema-ref-parser-kmp-js/1.0.0-SNAPSHOT/json-schema-ref-parser-kmp-js-1.0.0-SNAPSHOT.module",
+        "group": "io.zenwave360.jsonrefparser",
+        "module": "json-schema-ref-parser-kmp-js",
+        "version": "1.0.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../json-schema-ref-parser-kmp-js/1.0.0-SNAPSHOT/json-schema-ref-parser-kmp-js-1.0.0-SNAPSHOT.module",
+        "group": "io.zenwave360.jsonrefparser",
+        "module": "json-schema-ref-parser-kmp-js",
+        "version": "1.0.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../json-schema-ref-parser-kmp-jvm/1.0.0-SNAPSHOT/json-schema-ref-parser-kmp-jvm-1.0.0-SNAPSHOT.module",
+        "group": "io.zenwave360.jsonrefparser",
+        "module": "json-schema-ref-parser-kmp-jvm",
+        "version": "1.0.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../json-schema-ref-parser-kmp-jvm/1.0.0-SNAPSHOT/json-schema-ref-parser-kmp-jvm-1.0.0-SNAPSHOT.module",
+        "group": "io.zenwave360.jsonrefparser",
+        "module": "json-schema-ref-parser-kmp-jvm",
+        "version": "1.0.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../json-schema-ref-parser-kmp-jvm/1.0.0-SNAPSHOT/json-schema-ref-parser-kmp-jvm-1.0.0-SNAPSHOT.module",
+        "group": "io.zenwave360.jsonrefparser",
+        "module": "json-schema-ref-parser-kmp-jvm",
+        "version": "1.0.0-SNAPSHOT"
+      }
+    }
+  ]
+}

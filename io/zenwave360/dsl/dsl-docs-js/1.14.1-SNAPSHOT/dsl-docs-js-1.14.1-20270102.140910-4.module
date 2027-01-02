@@ -1,0 +1,151 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../dsl-docs/1.14.1-SNAPSHOT/dsl-docs-1.14.1-SNAPSHOT.module",
+    "group": "io.zenwave360.dsl",
+    "module": "dsl-docs",
+    "version": "1.14.1-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "jsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-dom-api-compat",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "io.zenwave360.dsl",
+          "module": "dsl-views",
+          "version": {
+            "requires": "1.14.1-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "dsl-docs-js-1.14.1-SNAPSHOT.klib",
+          "url": "dsl-docs-js-1.14.1-SNAPSHOT.klib",
+          "size": 729043,
+          "sha512": "e73a766e230b2c43944a1d8112d04cd8fdd6453b0e86754917ab1faacbc32d5a26ba9570e66c8ecdca2c1735dfb62aa7a25e6ff8866b3688e071885b9720fd94",
+          "sha256": "317ed9058bd1d511f23dbb540472b82c0ca003999245c68f8a6d9b345615e496",
+          "sha1": "dfbe1a8e930998cd9d91e3a995ed9ecb4881e8fb",
+          "md5": "f95890c17ace9bc337349737a2f116a3"
+        }
+      ]
+    },
+    {
+      "name": "jsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-dom-api-compat",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "io.zenwave360.dsl",
+          "module": "dsl-views",
+          "version": {
+            "requires": "1.14.1-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "io.zenwave360.dsl",
+          "module": "dsl-eventmodeling",
+          "version": {
+            "requires": "1.14.1-SNAPSHOT"
+          }
+        },
+        {
+          "group": "it.krzeminski",
+          "module": "snakeyaml-engine-kmp",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.6.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "dsl-docs-js-1.14.1-SNAPSHOT.klib",
+          "url": "dsl-docs-js-1.14.1-SNAPSHOT.klib",
+          "size": 729043,
+          "sha512": "e73a766e230b2c43944a1d8112d04cd8fdd6453b0e86754917ab1faacbc32d5a26ba9570e66c8ecdca2c1735dfb62aa7a25e6ff8866b3688e071885b9720fd94",
+          "sha256": "317ed9058bd1d511f23dbb540472b82c0ca003999245c68f8a6d9b345615e496",
+          "sha1": "dfbe1a8e930998cd9d91e3a995ed9ecb4881e8fb",
+          "md5": "f95890c17ace9bc337349737a2f116a3"
+        }
+      ]
+    },
+    {
+      "name": "jsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "files": [
+        {
+          "name": "dsl-docs-js-1.14.1-SNAPSHOT-sources.jar",
+          "url": "dsl-docs-js-1.14.1-SNAPSHOT-sources.jar",
+          "size": 109021,
+          "sha512": "0c28375a761c88fd6f5dd5357239c587ad0cf781ab7faee4d18c17c996e648902e88bea81bbb496186fca1d10895c20e6867d9b6b30c69a278993b4f0947d3da",
+          "sha256": "5a7f28993008d7e74eb942b72419b1baf2354e091fdc640fd9ca3983ae2dd72f",
+          "sha1": "5e8ea5ee01c68445ae4fc5e8acea0e864617af85",
+          "md5": "499a5c81a1d0f312e9998fbc27f464de"
+        }
+      ]
+    }
+  ]
+}

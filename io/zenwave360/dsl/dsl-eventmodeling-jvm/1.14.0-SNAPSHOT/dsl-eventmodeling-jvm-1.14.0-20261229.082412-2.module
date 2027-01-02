@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../dsl-eventmodeling/1.14.0-SNAPSHOT/dsl-eventmodeling-1.14.0-SNAPSHOT.module",
+    "group": "io.zenwave360.dsl",
+    "module": "dsl-eventmodeling",
+    "version": "1.14.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.zenwave360.dsl",
+          "module": "dsl-kotlin",
+          "version": {
+            "requires": "1.14.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "dsl-eventmodeling-jvm-1.14.0-SNAPSHOT.jar",
+          "url": "dsl-eventmodeling-jvm-1.14.0-SNAPSHOT.jar",
+          "size": 503536,
+          "sha512": "2d10197f3fafee717f014c5304698456e241929f5a294c29e766336e2f6aa4adde21947a2ea211ee9095289aa88de6b59d9e04c20002b2e1888d88bb0b024c9d",
+          "sha256": "767a56e09da4898cf6c65efdf5c3583a95736f3b731f1bc7e712e85b9f3ad763",
+          "sha1": "e8529754de4d01e37677db65fa21736d30dad144",
+          "md5": "233a09c99f4e27f62d9156d05651f6ea"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.zenwave360.dsl",
+          "module": "dsl-kotlin",
+          "version": {
+            "requires": "1.14.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "it.krzeminski",
+          "module": "snakeyaml-engine-kmp",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.6.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "dsl-eventmodeling-jvm-1.14.0-SNAPSHOT.jar",
+          "url": "dsl-eventmodeling-jvm-1.14.0-SNAPSHOT.jar",
+          "size": 503536,
+          "sha512": "2d10197f3fafee717f014c5304698456e241929f5a294c29e766336e2f6aa4adde21947a2ea211ee9095289aa88de6b59d9e04c20002b2e1888d88bb0b024c9d",
+          "sha256": "767a56e09da4898cf6c65efdf5c3583a95736f3b731f1bc7e712e85b9f3ad763",
+          "sha1": "e8529754de4d01e37677db65fa21736d30dad144",
+          "md5": "233a09c99f4e27f62d9156d05651f6ea"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "dsl-eventmodeling-jvm-1.14.0-SNAPSHOT-sources.jar",
+          "url": "dsl-eventmodeling-jvm-1.14.0-SNAPSHOT-sources.jar",
+          "size": 78754,
+          "sha512": "47bee58361eba2bf7ed57a4cce2cded214997ccb8f259b746f2c4eb7dad57914bfe05fd80b22ffec7cfb14fa871822462141ec6a9ac42bf28d39c49e0d867691",
+          "sha256": "b4524bc88fdf2d80f599a7c85e030272c95188e2365c4b996402db6ef4d4b249",
+          "sha1": "73861ad5b78509ed903323f9bda107d6a21f7920",
+          "md5": "aaa7f1c0c524a9aac21c6c898f1883a0"
+        }
+      ]
+    }
+  ]
+}
